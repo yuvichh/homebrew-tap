@@ -1,28 +1,28 @@
 class Mux < Formula
-  desc "Copy and sync files between folders, the web and other machines"
+  desc "Copy and sync files between folders, the web, buckets and other machines"
   homepage "https://github.com/yuvichh/mux"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/yuvichh/mux/releases/download/v0.4.0/mux-aarch64-darwin.tar.gz"
-      sha256 "20ef97001a5d77583a2a87ff48833dbbbc03e130fa419e17dc156d50a762f7cb"
+      url "https://github.com/yuvichh/mux/releases/download/v0.5.0/mux-aarch64-darwin.tar.gz"
+      sha256 "c81e2cfd258b79b8d6ca77ee17da82094feb5c52c8a383546284dd713aeae7c9"
     end
     on_intel do
-      url "https://github.com/yuvichh/mux/releases/download/v0.4.0/mux-x86_64-darwin.tar.gz"
-      sha256 "fe8e08bfbfdc8e6b49397901427a146d17dc3d0543032b9c122869174705c1ac"
+      url "https://github.com/yuvichh/mux/releases/download/v0.5.0/mux-x86_64-darwin.tar.gz"
+      sha256 "eb47038fb472ed00b9211306294ba91a9144a276fd565319fa2593fa14aa2b4d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yuvichh/mux/releases/download/v0.4.0/mux-aarch64-linux.tar.gz"
-      sha256 "2f2968be12df16c1d8212d041b91e80220804379118e48ff6d24011ad5f36c4d"
+      url "https://github.com/yuvichh/mux/releases/download/v0.5.0/mux-aarch64-linux.tar.gz"
+      sha256 "aa661a99263658db25e6acdb2956df60b009e50ca994deb8cd95409de71741c6"
     end
     on_intel do
-      url "https://github.com/yuvichh/mux/releases/download/v0.4.0/mux-x86_64-linux.tar.gz"
-      sha256 "53d992a71a6c48140818d0daeffce7f34de0d121907ffbb5d1ab31e369cefc61"
+      url "https://github.com/yuvichh/mux/releases/download/v0.5.0/mux-x86_64-linux.tar.gz"
+      sha256 "d6771561b9254c6c1af3d05da436f95e3b70dfba95062725dc5bf5b6b9bfd088"
     end
   end
 
